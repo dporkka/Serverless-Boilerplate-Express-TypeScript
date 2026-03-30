@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@prisma/client": "^5.11.0",
-    "express": "^4.19.1",
+    "express": "^4.22.1",
     "express-async-errors": "^3.1.1",
     "helmet": "^7.1.0",
     "serverless-http": "^3.2.0"
@@ -47,7 +47,7 @@
     "cross-env": "^7.0.3",
     "cross-spawn": "^7.0.3",
     "dotenv-cli": "^7.4.1",
-    "esbuild": "~0.16.17",
+    "esbuild": "~0.27.4",
     "eslint": "^8.57.0",
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-config-airbnb-typescript": "^18.0.0",
@@ -68,14 +68,14 @@
     "prisma": "^5.11.0",
     "rimraf": "^5.0.5",
     "semantic-release": "^22.0.12",
-    "serverless": "^3.38.0",
+    "serverless": "^4.33.0",
     "serverless-dotenv-plugin": "^6.0.0",
-    "serverless-esbuild": "^1.52.1",
-    "serverless-offline": "^13.3.3",
+    "serverless-esbuild": "^1.57.0",
+    "serverless-offline": "^14.5.0",
     "start-server-and-test": "^2.0.3",
     "supertest": "^6.3.4",
     "tsconfig-paths": "^4.2.0",
-    "tsx": "^4.7.1",
+    "tsx": "^4.21.0",
     "typescript": "^5.4.3"
   },
   "config": {
